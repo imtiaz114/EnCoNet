@@ -1,3 +1,7 @@
+
+# ⚠️ Repository Status — Work in Progress
+
+This repository is currently being updated and refined alongside the ongoing development and revision of the associated research work. Some code, documentation, experiment configurations, and reproduction instructions may be incomplete or subject to change. The repository will be updated progressively as the implementation and documentation are finalized.
 # EnCoNet: Lightweight Ensemble 1D CNNs for Synthetic Speech Attribution
 
 This repository contains the official implementation of EnCoNet, a lightweight ensemble framework of 1D convolutional neural networks for synthetic speech attribution, including semi-supervised fine-tuning for improved robustness under severe distortions.
