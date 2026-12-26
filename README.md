@@ -92,7 +92,7 @@ Dataset organization, preprocessing procedures, and expected directory structure
 Clone the repository:
 
 ```bash
-git clone <YOUR-REPOSITORY-URL>
+git clone https://github.com/imtiaz114/EnCoNet.git
 cd EnCoNet
 ```
 
