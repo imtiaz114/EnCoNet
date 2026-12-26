@@ -1,24 +1,16 @@
-
-# ⚠️ Repository Status — Work in Progress
-
-This repository is currently being updated and refined alongside the ongoing development and revision of the associated research work. Some code, documentation, experiment configurations, and reproduction instructions may be incomplete or subject to change. The repository will be updated progressively as the implementation and documentation are finalized.
 # EnCoNet: Lightweight Ensemble 1D CNNs for Synthetic Speech Attribution
 
-This repository contains the official implementation of EnCoNet, a lightweight ensemble framework of 1D convolutional neural networks for synthetic speech attribution, including semi-supervised fine-tuning for improved robustness under severe distortions.
-
-## Paper
-
-This repository contains the implementation associated with:
-
-**EnCoNet: Lightweight Ensemble 1D CNNs for Synthetic Speech Attribution**
-
-Authors: Imtiaz Ahmed, Utsab Saha, Md Boktiar Mahbub Murad, Tasnim Nishat Islam, Swojan Datta, Tahsina Farah Sanam, Hafiz Imtiaz
+> **Repository Status: Work in Progress**
+>
+> This repository is under active development alongside the associated research work. Code, experiment configurations, documentation, and reproduction instructions are being progressively organized and updated. Some components may be incomplete or subject to change.
 
 ## Overview
 
-EnCoNet is a lightweight ensemble framework designed for synthetic speech attribution in an open-set classification setting. The framework combines multiple 1D CNN architectures to capture complementary characteristics of speech signals.
+EnCoNet is an ensemble-based framework for synthetic speech attribution using multiple one-dimensional convolutional neural network (1D CNN) architectures.
 
-The proposed framework incorporates:
+The framework combines complementary 1D CNN architectures through majority-voting ensemble learning and incorporates semi-supervised fine-tuning using pseudo-labels to improve performance under challenging speech distortion conditions.
+
+The proposed framework explores the following components:
 
 - ResNet-style 1D CNN
 - EfficientNet-style 1D CNN
@@ -27,23 +19,46 @@ The proposed framework incorporates:
 - InceptionNet-style 1D CNN
 - Majority-voting ensemble learning
 - Semi-supervised fine-tuning using pseudo-labels
-- Evaluation under weakly and strongly distorted conditions
+- Evaluation under varying levels of speech distortion
 
-## Results
+## Paper
 
-On the IEEE SP Cup 2022 evaluation datasets, the best-performing ensemble configurations achieved:
+This repository contains the implementation associated with the following research paper:
 
-| Evaluation Part | Best Configuration | Accuracy |
+**EnCoNet: An Ensemble-based Synthetic Speech Attribution Scheme with Convolutional Neural Networks**
+
+**Authors:** Imtiaz Ahmed, Utsab Saha, Md Boktiar Mahbub Murad, Tasnim Nishat Islam, Swojan Datta, Tahsina Farah Sanam, and Hafiz Imtiaz.
+
+**Publication:** Heliyon
+
+**DOI:** To be added.
+
+## Experimental Results
+
+### IEEE Signal Processing Cup 2022
+
+The best-performing ensemble configurations reported in the paper achieved the following classification accuracies:
+
+| Evaluation Part | Best Ensemble Configuration | Accuracy |
 |---|---|---:|
 | Part 1 | Res-Vgg-CNext | 96.4% |
 | Part 2 | Res-Eff-CNext | 97.6% |
 | Part 3 | Res-Eff-CNext | 50.4% |
 
-Semi-supervised fine-tuning further improved the EfficientNet-style 1D CNN performance on the highly distorted evaluation dataset from 44.1% to 50.9%.
+### Semi-Supervised Fine-Tuning
 
-On the custom synthetic classes derived from ASVspoof 2019, the proposed model achieved an evaluation score of 98%.
+For the highly distorted Evaluation Part 3 dataset, semi-supervised fine-tuning improved the EfficientNet-style 1D CNN accuracy from **44.1% to 50.9%**.
+
+### ASVspoof 2019
+
+The models were additionally evaluated using a custom synthetic speech classification setting derived from ASVspoof 2019. The best reported classification accuracy was **98.0% under the evaluation condition without added noise**.
+
+For detailed experimental settings, evaluation conditions, and results, please refer to the associated paper.
 
 ## Repository Structure
+
+The repository is being organized into the following components:
+
 
 EnCoNet/
 ├── models/          # Proposed 1D CNN architectures
@@ -57,37 +72,56 @@ EnCoNet/
 ├── evaluate.py      # Evaluation entry point
 └── README.md
 
+
+*Note: The repository structure and implementation are being updated. Some components may not yet be available.*
+
 ## Datasets
 
 The experiments use the following publicly available datasets:
 
-- IEEE Signal Processing Cup 2022 dataset: https://www.kaggle.com/datasets/dduongtrandai/spcup2022
-- ASVspoof 2019: https://datashare.ed.ac.uk/items/31074a11-b6f6-4e92-a4ad-07093f8c0c45
-- LibriSpeech: https://www.openslr.org/12
+- **IEEE Signal Processing Cup 2022:** [Dataset on Kaggle](https://www.kaggle.com/datasets/dduongtrandai/spcup2022)
+- **ASVspoof 2019:** [Official dataset repository](https://datashare.ed.ac.uk/items/31074a11-b6f6-4e92-a4ad-07093f8c0c45)
+- **LibriSpeech:** [OpenSLR](https://www.openslr.org/12)
 
-Please obtain the datasets from their respective official sources and follow their individual terms of use.
+Please obtain the datasets from their respective sources and comply with their individual licenses and terms of use.
 
-The expected directory structure and preprocessing steps are described below.
+Dataset organization, preprocessing procedures, and expected directory structures will be documented as the reproduction pipeline is finalized.
 
 ## Installation
 
 Clone the repository:
 
+```bash
 git clone <YOUR-REPOSITORY-URL>
 cd EnCoNet
+```
 
-Install dependencies:
+Install the required dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
 ## Reproducing the Results
 
-<This portion will be added soon!!!>
+Detailed instructions for dataset preparation, preprocessing, model training, ensemble evaluation, and semi-supervised fine-tuning are currently being prepared.
+
+This section will be updated as the implementation and experiment configurations are finalized.
 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
+The MIT License applies only to the original code distributed in this repository.
+
 ## Third-Party Resources
 
-This repository may use third-party datasets, pretrained models, and software packages that are subject to their respective licenses and terms of use. The MIT License applies only to the original code in this repository.
+This project may use third-party datasets, pretrained models, and software packages that are subject to their respective licenses and terms of use. Users are responsible for complying with the applicable licensing and usage requirements of these resources.
+
+## Citation
+
+If you use this repository in your research, please cite the associated paper:
+
+[ To be added.]
+
+*Note: Please update the BibTeX entry with the final publication year, volume, article number, and DOI when the publication details become available.*
