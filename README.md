@@ -59,7 +59,7 @@ For detailed experimental settings, evaluation conditions, and results, please r
 
 The repository is being organized into the following components:
 
-
+```text
 EnCoNet/
 ├── models/          # Proposed 1D CNN architectures
 ├── ensemble/        # Ensemble and majority-voting implementation
@@ -71,7 +71,7 @@ EnCoNet/
 ├── train.py         # Training entry point
 ├── evaluate.py      # Evaluation entry point
 └── README.md
-
+```
 
 *Note: The repository structure and implementation are being updated. Some components may not yet be available.*
 
